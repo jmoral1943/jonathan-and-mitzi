@@ -2,7 +2,7 @@
  * Jonathan & Mitzi — Save the Date
  * Paste your published Google Form link below (replace the placeholder string).
  */
-const GOOGLE_FORM_URL = "PASTE_YOUR_GOOGLE_FORM_URL_HERE";
+const GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLScWUZ-7UHTVyc8oUFEb7z3a-vq-b7UIpyDM4RbtQgD7vB_ELA/viewform";
 
 // Target wedding date: September 3, 2027 (Phoenix, AZ — MST, UTC-7)
 const WEDDING_DATE_MS = new Date("2027-09-03T16:00:00-07:00").getTime();
