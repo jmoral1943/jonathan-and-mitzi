@@ -348,16 +348,20 @@ body {
   height: 100%;
   object-fit: cover;
   object-position: center 80%;
-  filter: grayscale(100%) contrast(1.06) brightness(1.02);
+  filter: contrast(1.04) saturate(1.04);
   display: block;
 }
 
 .polaroid--top .polaroid-frame img {
-  object-position: 38% 82%;
+  object-position: 36% 72%;
+  transform: scale(1.35);
+  transform-origin: 36% 74%;
 }
 
 .polaroid--bottom .polaroid-frame img {
-  object-position: 60% 76%;
+  object-position: 62% 70%;
+  transform: scale(1.48);
+  transform-origin: 64% 72%;
 }
 
 /* Scalloped Embossed Oval Card */
@@ -601,9 +605,10 @@ body {
 
 .countdown-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(60px, 92px));
+  grid-template-columns: repeat(4, minmax(56px, 90px));
   justify-content: center;
-  gap: clamp(10px, 3vw, 22px);
+  max-width: 100%;
+  gap: clamp(6px, 2.2vw, 22px);
 }
 
 .cd-item {
@@ -697,16 +702,20 @@ body {
   height: 100%;
   object-fit: cover;
   object-position: center 85%;
-  filter: grayscale(100%) contrast(1.08);
+  filter: contrast(1.04) saturate(1.04);
   display: block;
 }
 
 .locket-heart--left .locket-photo img {
-  object-position: 48% 88%;
+  object-position: 48% 80%;
+  transform: scale(1.85);
+  transform-origin: 48% 82%;
 }
 
 .locket-heart--right .locket-photo img {
-  object-position: 36% 85%;
+  object-position: 36% 74%;
+  transform: scale(1.8);
+  transform-origin: 36% 75%;
 }
 
 .locket-hinge {
