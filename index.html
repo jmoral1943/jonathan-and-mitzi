@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Jonathan &amp; Mitzi — Save the Date | September 3, 2027</title>
+  <meta name="description" content="You're invited to save the date for the wedding of Jonathan Morales &amp; Mitzi Amador on September 3, 2027 at Ashley's Castle in Phoenix, Arizona." />
+
+  <!-- Social / iMessage / WhatsApp Link Preview -->
+  <meta property="og:title" content="Jonathan &amp; Mitzi — Save Our Date" />
+  <meta property="og:description" content="September 3, 2027 · Ashley's Castle, Phoenix, AZ. Tap to open your envelope and share your mailing address." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/photo-tulips.jpg" />
+  <meta name="theme-color" content="#F8F6F0" />
+
+  <!-- Google Fonts matching the ivory calligraphy & editorial serif aesthetic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle SVG paper grain filter used across envelope & stationery -->
+  <svg class="svg-defs" aria-hidden="true" width="0" height="0">
+    <defs>
+      <filter id="paper-grain" x="0%" y="0%" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" stitchTiles="stitch" result="noise" />
+        <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.045 0" in="noise" result="softNoise" />
+        <feComposite in="SourceGraphic" in2="softNoise" operator="over" />
+      </filter>
+      <clipPath id="heart-clip-left" clipPathUnits="objectBoundingBox">
+        <path d="M 0.5,0.88 C 0.25,0.72 0.06,0.54 0.06,0.32 C 0.06,0.16 0.18,0.06 0.32,0.06 C 0.41,0.06 0.47,0.11 0.5,0.18 C 0.53,0.11 0.59,0.06 0.68,0.06 C 0.82,0.06 0.94,0.16 0.94,0.32 C 0.94,0.54 0.75,0.72 0.5,0.88 Z" />
+      </clipPath>
+    </defs>
+  </svg>
+
+  <!-- ==================== PAGE 1: CLOSED ENVELOPE COVER ==================== -->
+  <main id="cover-view" class="cover-view is-active" aria-label="Closed Wedding Envelope">
+    <div class="envelope-cover">
+      <!-- Diagonal side seams & pocket lines -->
+      <div class="cover-seam cover-seam--left" aria-hidden="true"></div>
+      <div class="cover-seam cover-seam--right" aria-hidden="true"></div>
+      <div class="cover-flap" aria-hidden="true"></div>
+
+      <div class="cover-content">
+        <p class="tracked-label cover-kicker">YOU&rsquo;VE GOT MAIL FROM</p>
+
+        <h1 class="script-names cover-names" aria-label="Jonathan & Mitzi">
+          <span class="name-line">Jonathan</span>
+          <span class="name-line"><span class="amp">&amp;</span> Mitzi</span>
+        </h1>
+
+        <button id="open-envelope-btn" class="wax-seal-btn" type="button" aria-label="Tap to open invitation">
+          <span class="wax-seal">
+            <span class="wax-seal-inner">
+              <span class="monogram-text">JM</span>
+            </span>
+          </span>
+          <span class="tracked-label tap-label">TAP TO OPEN</span>
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <!-- ==================== PAGE 2: OPEN INVITATION ==================== -->
+  <div id="invitation-view" class="invitation-view" aria-hidden="true">
+    <section class="invitation-hero">
+      <!-- Open Envelope & Stationery Composition -->
+      <div class="envelope-stage">
+        <div class="envelope-canvas">
+          <!-- Back of open envelope -->
+          <div class="env-back" aria-hidden="true"></div>
+
+          <!-- Left cascading green amaranthus -->
+          <svg class="floral-amaranthus" viewBox="0 0 90 320" aria-hidden="true">
+            <g fill="none" stroke="#6E7D58" stroke-linecap="round">
+              <path d="M55,15 C42,60 36,125 40,210 C42,250 38,285 32,305" stroke-width="2.2" />
+              <path d="M50,35 C30,75 24,135 28,195" stroke-width="1.6" />
+              <path d="M58,50 C68,95 66,155 58,225" stroke-width="1.5" />
+            </g>
+            <g fill="#8A9970" opacity="0.92">
+              <circle cx="48" cy="24" r="5" /><circle cx="38" cy="40" r="5.5" /><circle cx="52" cy="48" r="4.8" />
+              <circle cx="33" cy="58" r="5" /><circle cx="44" cy="68" r="5.5" /><circle cx="58" cy="72" r="4.5" />
+              <circle cx="29" cy="82" r="4.8" /><circle cx="40" cy="92" r="5.2" /><circle cx="55" cy="96" r="4.6" />
+              <circle cx="27" cy="108" r="4.5" /><circle cx="39" cy="116" r="5" /><circle cx="58" cy="120" r="4.4" />
+              <circle cx="26" cy="134" r="4.2" /><circle cx="39" cy="142" r="4.8" /><circle cx="56" cy="148" r="4.2" />
+              <circle cx="28" cy="160" r="4" /><circle cx="40" cy="168" r="4.6" /><circle cx="55" cy="176" r="4" />
+              <circle cx="29" cy="186" r="3.8" /><circle cx="41" cy="196" r="4.3" /><circle cx="53" cy="204" r="3.6" />
+              <circle cx="40" cy="220" r="4" /><circle cx="38" cy="244" r="3.8" /><circle cx="36" cy="268" r="3.4" />
+              <circle cx="33" cy="290" r="3" />
+            </g>
+          </svg>
+
+          <!-- Photo Slot 1: Top Couple Polaroid -->
+          <figure class="polaroid polaroid--top">
+            <div class="polaroid-frame">
+              <img src="assets/photo-paris.jpg" alt="Jonathan and Mitzi in Paris in front of the Eiffel Tower" loading="eager" />
+            </div>
+          </figure>
+
+          <!-- Photo Slot 2: Bottom Couple Polaroid -->
+          <figure class="polaroid polaroid--bottom">
+            <div class="polaroid-frame">
+              <img src="assets/photo-boat.jpg" alt="Jonathan and Mitzi kissing in a rowboat" loading="eager" />
+            </div>
+          </figure>
+
+          <!-- Scalloped Embossed Oval Card -->
+          <div class="scalloped-card">
+            <div class="scalloped-inner">
+              <p class="script-names card-names">
+                <span class="name-line">Jonathan</span>
+                <span class="name-line"><span class="amp">&amp;</span> Mitzi</span>
+              </p>
+            </div>
+          </div>
+
+          <!-- Top Floral Arrangement (White Roses & Calla Lilies) -->
+          <svg class="floral-top" viewBox="0 0 260 190" aria-hidden="true">
+            <!-- Greenery stems -->
+            <g fill="none" stroke="#7A8767" stroke-width="2" stroke-linecap="round">
+              <path d="M128,110 C126,70 118,40 108,22" />
+              <path d="M138,112 C155,75 175,50 195,38" />
+              <path d="M112,120 C85,105 62,102 42,106" />
+              <path d="M150,126 C178,116 205,112 225,108" />
+            </g>
+            <!-- Leaves -->
+            <g fill="#8D9B77" opacity="0.88">
+              <ellipse cx="92" cy="72" rx="14" ry="7" transform="rotate(-35 92 72)" />
+              <ellipse cx="168" cy="78" rx="14" ry="7" transform="rotate(32 168 78)" />
+              <ellipse cx="72" cy="112" rx="13" ry="6" transform="rotate(-15 72 112)" />
+              <ellipse cx="195" cy="116" rx="13" ry="6" transform="rotate(18 195 116)" />
+            </g>
+            <!-- Calla Lilies -->
+            <g>
+              <path d="M105,18 C92,22 86,38 98,50 C110,56 122,42 118,24 Z" fill="#FCFBF7" stroke="#E0DDD3" stroke-width="1" />
+              <path d="M104,26 L104,40" stroke="#DFC98A" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M196,30 C184,32 178,46 188,58 C200,64 210,50 208,34 Z" fill="#FCFBF7" stroke="#E0DDD3" stroke-width="1" />
+              <path d="M195,38 L193,50" stroke="#DFC98A" stroke-width="2.2" stroke-linecap="round" />
+            </g>
+            <!-- White Garden Roses -->
+            <g>
+              <!-- Center rose -->
+              <circle cx="132" cy="108" r="24" fill="#FBF9F4" stroke="#E5E1D6" stroke-width="1.2" />
+              <path d="M118,105 C122,94 140,94 144,106 C146,116 132,124 122,116 C116,110 124,100 134,102" fill="none" stroke="#D8D3C5" stroke-width="1.4" />
+              <circle cx="132" cy="107" r="7" fill="#F2EFE6" stroke="#D8D3C5" stroke-width="1" />
+              <!-- Left rose -->
+              <circle cx="94" cy="94" r="19" fill="#FAF8F2" stroke="#E5E1D6" stroke-width="1.1" />
+              <path d="M84,92 C88,83 102,84 104,94 C104,102 92,107 86,100" fill="none" stroke="#D8D3C5" stroke-width="1.2" />
+              <!-- Right rose -->
+              <circle cx="172" cy="116" r="18" fill="#FAF8F2" stroke="#E5E1D6" stroke-width="1.1" />
+              <path d="M162,114 C166,105 180,106 182,116 C182,124 170,129 164,122" fill="none" stroke="#D8D3C5" stroke-width="1.2" />
+              <!-- Small baby's breath clusters -->
+              <g fill="#FFFFFF" stroke="#E2DFD5" stroke-width="0.6">
+                <circle cx="110" cy="130" r="4" /><circle cx="118" cy="136" r="3.5" /><circle cx="104" cy="138" r="3.5" />
+                <circle cx="152" cy="92" r="3.8" /><circle cx="160" cy="86" r="3.2" /><circle cx="144" cy="84" r="3" />
+              </g>
+            </g>
+          </svg>
+
+          <!-- Ruffled Lace Heart Card -->
+          <div class="heart-card">
+            <svg class="heart-svg" viewBox="0 0 260 235" aria-hidden="true">
+              <!-- Outer scalloped lace halo -->
+              <path class="heart-lace" d="M130,224 C75,188 14,136 14,76 C14,36 44,12 80,12 C104,12 120,25 130,42 C140,25 156,12 180,12 C216,12 246,36 246,76 C246,136 185,188 130,224 Z" />
+              <!-- Inner smooth heart paper -->
+              <path class="heart-paper" d="M130,210 C82,178 28,132 28,78 C28,45 53,26 82,26 C103,26 120,38 130,54 C140,38 157,26 178,26 C207,26 232,45 232,78 C232,132 178,178 130,210 Z" />
+            </svg>
+            <div class="heart-text">
+              <p class="tracked-label heart-title">SAVE OUR DATE</p>
+              <p class="tracked-label heart-date">3 SEPTEMBER 2027</p>
+            </div>
+          </div>
+
+          <!-- Front Envelope Pocket & Embossed Crest -->
+          <div class="env-pocket">
+            <div class="env-crest">
+              <span class="crest-ring">
+                <span class="monogram-text crest-monogram">JM</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Bottom-right crossed Calla Lilies -->
+          <svg class="floral-bottom-right" viewBox="0 0 180 180" aria-hidden="true">
+            <g fill="none" stroke="#6E7D58" stroke-width="2.4" stroke-linecap="round">
+              <path d="M132,48 C108,95 82,138 56,172" />
+              <path d="M148,108 C118,128 84,148 44,162" />
+            </g>
+            <!-- Top lily -->
+            <path d="M136,20 C120,24 114,44 128,58 C142,64 156,48 152,26 Z" fill="#FCFBF7" stroke="#DFDCD2" stroke-width="1.1" />
+            <path d="M135,30 L133,46" stroke="#DFC98A" stroke-width="2.5" stroke-linecap="round" />
+            <!-- Lower lily -->
+            <path d="M156,92 C142,96 138,112 150,122 C162,126 172,112 168,96 Z" fill="#FCFBF7" stroke="#DFDCD2" stroke-width="1.1" />
+            <path d="M155,100 L153,112" stroke="#DFC98A" stroke-width="2.2" stroke-linecap="round" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Details & Direct Google Form CTA -->
+      <div class="details-block">
+        <h2 class="script-heading">Formal invitation to follow</h2>
+
+        <div class="event-meta">
+          <p class="tracked-label">3 SEPTEMBER 2027</p>
+          <p class="tracked-label">ASHLEY&rsquo;S CASTLE &middot; PHOENIX, AZ</p>
+        </div>
+
+        <p class="editorial-copy">
+          Formal invitation to follow, please click below to share your address&hellip;
+        </p>
+
+        <a
+          id="share-address-btn"
+          class="outline-btn"
+          href="#google-form"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          SHARE YOUR ADDRESS
+        </a>
+
+        <div class="countdown-section">
+          <p class="tracked-label countdown-title">THE COUNTDOWN IS ON!</p>
+          <div class="countdown-grid" id="countdown" aria-live="polite">
+            <div class="cd-item">
+              <span class="cd-num" id="cd-days">--</span>
+              <span class="cd-unit">DAYS</span>
+            </div>
+            <div class="cd-item">
+              <span class="cd-num" id="cd-hours">--</span>
+              <span class="cd-unit">HOURS</span>
+            </div>
+            <div class="cd-item">
+              <span class="cd-num" id="cd-mins">--</span>
+              <span class="cd-unit">MINUTES</span>
+            </div>
+            <div class="cd-item">
+              <span class="cd-num" id="cd-secs">--</span>
+              <span class="cd-unit">SECONDS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAUPE FOOTER & DOUBLE-HEART LOCKET ==================== -->
+    <footer class="invitation-footer">
+      <!-- Silver Double-Heart Locket with Ivory Ribbon -->
+      <div class="locket-wrapper" aria-label="Couple locket">
+        <!-- Ivory satin ribbon -->
+        <svg class="locket-ribbon" viewBox="0 0 220 90" aria-hidden="true">
+          <path d="M40,68 C70,30 92,18 110,42 C128,18 150,30 180,68" fill="none" stroke="#E8E1D3" stroke-width="11" stroke-linecap="round" />
+          <path d="M40,68 C70,30 92,18 110,42 C128,18 150,30 180,68" fill="none" stroke="#D5CCB9" stroke-width="3" stroke-linecap="round" />
+          <path d="M98,42 L74,82 M122,42 L146,82" fill="none" stroke="#E5DEC9" stroke-width="7" stroke-linecap="round" />
+        </svg>
+
+        <div class="locket-hearts">
+          <!-- Photo Slot 3: Left Heart Locket (Replace with Jonathan's childhood photo) -->
+          <div class="locket-heart locket-heart--left">
+            <div class="locket-photo">
+              <img src="assets/photo-tulips.jpg" alt="Jonathan and Mitzi at sunset" />
+            </div>
+          </div>
+
+          <span class="locket-hinge" aria-hidden="true"></span>
+
+          <!-- Photo Slot 4: Right Heart Locket (Replace with Mitzi's childhood photo) -->
+          <div class="locket-heart locket-heart--right">
+            <div class="locket-photo">
+              <img src="assets/photo-paris.jpg" alt="Jonathan and Mitzi in Paris" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="script-names footer-names">Jonathan &amp; Mitzi</p>
+
+      <p class="footer-contact">
+        For any questions, please contact us at:<br />
+        <a href="mailto:mitziamador99@gmail.com">mitziamador99@gmail.com</a>
+      </p>
+
+      <button id="go-back-btn" class="go-back-btn tracked-label" type="button">
+        GO BACK
+      </button>
+    </footer>
+  </div>
+
+  <!-- Helpful notice modal if the Google Form URL hasn't been pasted into script.js yet -->
+  <div id="form-notice-modal" class="modal-backdrop" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <h3 id="modal-title" class="tracked-label">GOOGLE FORM LINK NEEDED</h3>
+      <p class="editorial-copy">
+        Your Save the Date website is ready! Once you create your Google Form using the setup script, paste its shareable URL into <code>GOOGLE_FORM_URL</code> in <code>script.js</code> so this button opens it directly.
+      </p>
+      <button id="close-modal-btn" class="outline-btn" type="button">CLOSE</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
