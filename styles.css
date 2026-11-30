@@ -273,10 +273,10 @@ body {
 /* Scalable Envelope Stage (Preserves exact composition on mobile & desktop) */
 .envelope-stage {
   width: 100%;
-  max-width: 580px;
+  max-width: 740px;
   display: flex;
   justify-content: center;
-  margin-bottom: clamp(26px, 5vw, 48px);
+  margin-bottom: clamp(26px, 5vw, 52px);
 }
 
 .envelope-canvas {
@@ -285,6 +285,27 @@ body {
   height: 620px;
   flex-shrink: 0;
   transform-origin: top center;
+}
+
+/* Larger, grander desktop presence matching the reference */
+@media (min-width: 780px) {
+  .envelope-stage {
+    height: 820px;
+  }
+
+  .envelope-canvas {
+    transform: scale(1.32);
+  }
+}
+
+@media (min-width: 580px) and (max-width: 779px) {
+  .envelope-stage {
+    height: 695px;
+  }
+
+  .envelope-canvas {
+    transform: scale(1.12);
+  }
 }
 
 /* Responsive proportional scaling on mobile screens */
