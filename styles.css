@@ -707,15 +707,11 @@ body {
 }
 
 .locket-heart--left .locket-photo img {
-  object-position: 48% 80%;
-  transform: scale(1.85);
-  transform-origin: 48% 82%;
+  object-position: 52% 28%;
 }
 
 .locket-heart--right .locket-photo img {
-  object-position: 36% 74%;
-  transform: scale(1.8);
-  transform-origin: 36% 75%;
+  object-position: 54% 30%;
 }
 
 .locket-hinge {
