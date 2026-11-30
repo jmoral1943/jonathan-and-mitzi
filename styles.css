@@ -391,15 +391,15 @@ body {
 /* Scalloped Embossed Oval Card */
 .scalloped-card {
   position: absolute;
-  right: 46px;
-  top: 66px;
-  width: 280px;
-  height: 374px;
+  right: 28px;
+  top: 52px;
+  width: 318px;
+  height: 424px;
   z-index: 4;
   display: flex;
   align-items: flex-start;
   justify-content: center;
-  padding-top: 84px;
+  padding-top: 96px;
 }
 
 .scalloped-bg {
@@ -415,23 +415,23 @@ body {
   position: relative;
   z-index: 2;
   text-align: center;
-  width: 185px;
+  width: 215px;
   padding: 0 4px;
 }
 
 .card-names {
-  font-size: 2.55rem;
+  font-size: 3.05rem;
   color: var(--olive-text);
-  line-height: 0.94;
+  line-height: 0.92;
 }
 
 /* Ruffled Lace Heart Card */
 .heart-card {
   position: absolute;
-  right: 76px;
-  top: 242px;
-  width: 224px;
-  height: 208px;
+  right: 74px;
+  top: 280px;
+  width: 226px;
+  height: 210px;
   z-index: 5;
   display: flex;
   align-items: center;
