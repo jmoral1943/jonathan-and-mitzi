@@ -354,14 +354,14 @@ body {
 
 .polaroid--top .polaroid-frame img {
   object-position: 36% 72%;
-  transform: scale(1.35);
-  transform-origin: 36% 74%;
+  transform: translate(6%, -16%) scale(1.55);
+  transform-origin: center center;
 }
 
 .polaroid--bottom .polaroid-frame img {
-  object-position: 62% 70%;
-  transform: scale(1.48);
-  transform-origin: 64% 72%;
+  object-position: 50% 68%;
+  transform: translate(-8%, -14%) scale(1.6);
+  transform-origin: center center;
 }
 
 /* Scalloped Embossed Oval Card */
@@ -707,11 +707,11 @@ body {
 }
 
 .locket-heart--left .locket-photo img {
-  object-position: 52% 28%;
+  object-position: 50% 42%;
 }
 
 .locket-heart--right .locket-photo img {
-  object-position: 54% 30%;
+  object-position: 58% 40%;
 }
 
 .locket-hinge {
