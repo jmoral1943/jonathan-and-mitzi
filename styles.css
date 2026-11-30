@@ -12,15 +12,15 @@
   --olive-dark: #64614c;
   --crest-muted: #cecac0;
   --seal-ivory: #eeece9;
-  --taupe-footer: #8f887e;
+  --taupe-footer: #96897d;
   --countdown-ink: #373533;
   --white: #ffffff;
 
-  --font-script: "Alex Brush", cursive;
+  --font-script: "Luxurious Script", "Pinyon Script", cursive;
   --font-monogram: "Pinyon Script", cursive;
-  --font-tracked: "Cinzel", Georgia, serif;
-  --font-editorial: "Cormorant Garamond", Georgia, serif;
-  --font-timer: "Times New Roman", "Cormorant Garamond", Georgia, serif;
+  --font-tracked: "Baskervville", Georgia, serif;
+  --font-editorial: "Baskervville", "Cormorant Garamond", Georgia, serif;
+  --font-timer: "Times New Roman", "Baskervville", Georgia, serif;
 }
 
 *,
@@ -177,7 +177,8 @@ body {
 }
 
 .cover-names {
-  font-size: clamp(3.3rem, 11vw, 5.4rem);
+  font-size: clamp(4.4rem, 14vw, 6.8rem);
+  line-height: 0.78;
   color: var(--olive-dark);
   margin-bottom: clamp(14px, 3vh, 24px);
   animation: nameReveal 1.2s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
@@ -367,85 +368,82 @@ body {
 /* Scalloped Embossed Oval Card */
 .scalloped-card {
   position: absolute;
-  right: 56px;
-  top: 68px;
-  width: 248px;
-  height: 332px;
-  border-radius: 50%;
-  background:
-    radial-gradient(circle at 50% 40%, #f7f4ec 0%, #ece7da 100%);
-  box-shadow:
-    0 12px 28px rgba(68, 63, 49, 0.18),
-    inset 0 0 0 8px #f4f1e8,
-    inset 0 0 0 10px rgba(176, 170, 152, 0.45);
-  border: 4px dotted #ece7da;
+  right: 44px;
+  top: 52px;
+  width: 276px;
+  height: 368px;
   z-index: 4;
   display: flex;
   align-items: flex-start;
   justify-content: center;
-  padding-top: 62px;
+  padding-top: 78px;
+}
+
+.scalloped-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  filter: drop-shadow(0 12px 24px rgba(68, 63, 49, 0.2));
 }
 
 .scalloped-inner {
+  position: relative;
+  z-index: 2;
   text-align: center;
-  padding: 0 18px;
+  padding: 0 24px;
 }
 
 .card-names {
-  font-size: 3.15rem;
+  font-size: 3.85rem;
   color: var(--olive-text);
-  line-height: 0.94;
+  line-height: 0.78;
 }
 
-/* Ruffled Heart Card */
+/* Ruffled Lace Heart Card */
 .heart-card {
   position: absolute;
-  right: 84px;
-  top: 238px;
-  width: 210px;
-  height: 190px;
+  right: 70px;
+  top: 232px;
+  width: 224px;
+  height: 224px;
   z-index: 5;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-.heart-svg {
+.heart-bg {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
-  filter: drop-shadow(0 8px 16px rgba(64, 59, 44, 0.18));
-}
-
-.heart-lace {
-  fill: #f9f7f2;
-  stroke: #e1dcd0;
-  stroke-width: 2.5;
-  stroke-dasharray: 4 3;
-}
-
-.heart-paper {
-  fill: #f5f2e9;
-  stroke: rgba(180, 174, 156, 0.45);
-  stroke-width: 1.2;
+  object-fit: contain;
+  pointer-events: none;
+  filter: drop-shadow(0 8px 16px rgba(64, 59, 44, 0.16));
 }
 
 .heart-text {
   position: relative;
   z-index: 2;
   text-align: center;
-  padding-bottom: 14px;
+  padding-bottom: 18px;
 }
 
 .heart-title {
   font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.16em;
   color: var(--olive-text);
   margin-bottom: 6px;
 }
 
 .heart-date {
   font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 0.16em;
   color: var(--olive-text);
 }
 
@@ -496,13 +494,13 @@ body {
 /* Florals */
 .floral-top {
   position: absolute;
-  left: 165px;
-  top: 0;
-  width: 195px;
-  height: 145px;
+  left: 162px;
+  top: 6px;
+  width: 230px;
+  height: auto;
   z-index: 7;
   pointer-events: none;
-  filter: drop-shadow(0 4px 6px rgba(60, 56, 42, 0.12));
+  filter: drop-shadow(0 4px 8px rgba(60, 56, 42, 0.14));
 }
 
 .floral-amaranthus {
@@ -518,13 +516,13 @@ body {
 
 .floral-bottom-right {
   position: absolute;
-  right: 12px;
-  bottom: 0;
-  width: 145px;
-  height: 145px;
+  right: 6px;
+  bottom: -14px;
+  width: 165px;
+  height: auto;
   z-index: 7;
   pointer-events: none;
-  filter: drop-shadow(0 4px 6px rgba(60, 56, 42, 0.14));
+  filter: drop-shadow(0 4px 8px rgba(60, 56, 42, 0.16));
 }
 
 /* Details & CTA Block */
@@ -540,8 +538,8 @@ body {
 .script-heading {
   font-family: var(--font-script);
   font-weight: 400;
-  font-size: clamp(2.4rem, 7.5vw, 3.8rem);
-  line-height: 1.05;
+  font-size: clamp(3.1rem, 9.5vw, 4.9rem);
+  line-height: 0.92;
   color: var(--olive-text);
   margin: 0 0 18px;
 }
@@ -651,84 +649,19 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin-bottom: 24px;
+  margin-bottom: 12px;
 }
 
-.locket-ribbon {
-  width: 180px;
-  height: 74px;
-  margin-bottom: -24px;
-  z-index: 1;
-}
-
-.locket-hearts {
-  position: relative;
-  z-index: 2;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 2px;
-}
-
-.locket-heart {
-  width: 96px;
-  height: 88px;
-  background: linear-gradient(145deg, #f3f3f1, #c6c4be 60%, #e7e6e2);
-  clip-path: url(#heart-clip-left);
-  display: grid;
-  place-items: center;
-  padding: 8px;
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.28);
-}
-
-.locket-heart--left {
-  transform: rotate(-8deg);
-}
-
-.locket-heart--right {
-  transform: rotate(8deg);
-}
-
-.locket-photo {
-  width: 100%;
-  height: 100%;
-  clip-path: url(#heart-clip-left);
-  overflow: hidden;
-  background: #b5b1a8;
-}
-
-.locket-photo img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 85%;
-  filter: contrast(1.04) saturate(1.04);
+.locket-image {
+  width: clamp(210px, 52vw, 270px);
+  height: auto;
   display: block;
 }
 
-.locket-heart--left .locket-photo img {
-  object-position: 50% 42%;
-}
-
-.locket-heart--right .locket-photo img {
-  object-position: 58% 40%;
-  transform: translate(-10%, -5%) scale(1.22);
-  transform-origin: center center;
-}
-
-.locket-hinge {
-  width: 8px;
-  height: 18px;
-  border-radius: 4px;
-  background: linear-gradient(90deg, #b8b6b0, #f5f5f3, #9e9c96);
-  margin: 0 -5px;
-  z-index: 3;
-}
-
 .footer-names {
-  font-size: clamp(2.4rem, 7vw, 3.35rem);
+  font-size: clamp(3.2rem, 9vw, 4.6rem);
   color: var(--white);
-  margin-bottom: 18px;
+  margin-bottom: 14px;
 }
 
 .footer-contact {
