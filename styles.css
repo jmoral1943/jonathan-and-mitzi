@@ -542,11 +542,23 @@ body {
 
 .floral-amaranthus {
   position: absolute;
-  left: 16px;
-  top: 230px;
-  width: 78px;
+  left: 26px;
+  top: 215px;
+  width: 66px;
   height: auto;
   z-index: 7;
+  transform: scaleX(-1) rotate(-3deg);
+  pointer-events: none;
+}
+
+.floral-amaranthus-secondary {
+  position: absolute;
+  left: 14px;
+  top: 295px;
+  width: 44px;
+  height: auto;
+  z-index: 6;
+  transform: scaleX(-1) rotate(2deg);
   pointer-events: none;
 }
 
