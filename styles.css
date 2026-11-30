@@ -347,9 +347,17 @@ body {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 28%;
+  object-position: center 80%;
   filter: grayscale(100%) contrast(1.06) brightness(1.02);
   display: block;
+}
+
+.polaroid--top .polaroid-frame img {
+  object-position: 38% 82%;
+}
+
+.polaroid--bottom .polaroid-frame img {
+  object-position: 60% 76%;
 }
 
 /* Scalloped Embossed Oval Card */
@@ -688,9 +696,17 @@ body {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 30%;
+  object-position: center 85%;
   filter: grayscale(100%) contrast(1.08);
   display: block;
+}
+
+.locket-heart--left .locket-photo img {
+  object-position: 48% 88%;
+}
+
+.locket-heart--right .locket-photo img {
+  object-position: 36% 85%;
 }
 
 .locket-hinge {
