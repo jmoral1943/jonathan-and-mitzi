@@ -360,7 +360,7 @@ body {
 
 .polaroid--bottom .polaroid-frame img {
   object-position: 50% 68%;
-  transform: translate(-8%, -14%) scale(1.6);
+  transform: translate(-14%, -14%) scale(1.62);
   transform-origin: center center;
 }
 
@@ -712,6 +712,8 @@ body {
 
 .locket-heart--right .locket-photo img {
   object-position: 58% 40%;
+  transform: translate(-10%, -5%) scale(1.22);
+  transform-origin: center center;
 }
 
 .locket-hinge {
