@@ -392,7 +392,7 @@ body {
 .scalloped-card {
   position: absolute;
   right: 28px;
-  top: 52px;
+  top: 76px;
   width: 318px;
   height: 424px;
   z-index: 4;
@@ -415,12 +415,13 @@ body {
   position: relative;
   z-index: 2;
   text-align: center;
-  width: 215px;
-  padding: 0 4px;
+  width: 210px;
+  padding: 0 6px;
+  transform: rotate(-4deg);
 }
 
 .card-names {
-  font-size: 3.05rem;
+  font-size: 2.65rem;
   color: var(--olive-text);
   line-height: 0.92;
 }
